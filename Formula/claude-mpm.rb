@@ -5,8 +5,8 @@ class ClaudeMpm < Formula
 
   desc "Multi-Agent Project Manager framework for Claude Code"
   homepage "https://github.com/bobmatnyc/claude-mpm"
-  url "https://files.pythonhosted.org/packages/0a/46/2a177b20d2c2f4531a31dc105f861447e5f0ad71a7115f8417af68a541ac/claude_mpm-6.5.80.tar.gz"
-  sha256 "b424b7d66dae1fbe5bf6764588f53095dafe9fd402891e1807ad9037fa073aff"
+  url "https://files.pythonhosted.org/packages/c4/b0/7be5321b31172f78d1f0cb82884dd035266d63e87b25c4e2a2c66ddce2b7/claude_mpm-6.5.81.tar.gz"
+  sha256 "2a89af5f8c844faa9fb5993248cf5492fd0125a948822c9b22db76a7aaecb3e8"
   license "Elastic-2.0"
 
   # Dependencies
